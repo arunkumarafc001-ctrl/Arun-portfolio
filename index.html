@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arun Portfolio</title>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+li a{
+    text-decoration: none;
+    color:white
+}
+
+li a:hover{
+    color: orange;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section:nth-child(even){
+    background-color: #f5f5f5;
+}
+
+section:first-of-type {
+    background-color: #222;
+    color: white;
+}
+
+h2{
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+/* project cards */
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    width: 200px;
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* skills box */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.skill-box {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    opacity: 0.8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+@media (max-width: 600px){
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+button {
+    padding: 8px 15px;
+    border:none;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+
+}
+
+button:hover {
+    background: #ff8c00;
+}
+p{
+    line-height: 1.5;
+}
+
+nav h2{
+    font-weight: bold;
+}
+
+
+#home h2{
+    color: white;
+}
+
+button.btn{
+    width: 150px;
+    max-width: 90%;
+}
+
+.profile-pic{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid black;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Skills colors */
+.skill-html { background: #f39c12; }
+.skill-css { background: #2980b9; }
+.skill-js { background: #f1c40f; color: #000; }
+.skill-python { background: #2ecc71; }
+.skill-sql { background: #e74c3c; }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>Arun</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#resume">Resume</a></li>
+        </ul>
+    </nav>
+
+   
+    <!-- Home -->
+    <section id="home">
+        <h2>Hi, I am Arun 👋🏼</h2>
+        <p>Frontend Developer</p>
+        <img src="arun.jpg" alt="Arun" class="profile-pic">
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About</h2>
+        <p>I am from Kovilpatti. I love building my websites.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <span class="skill-box skill-html">HTML</span>
+            <span class="skill-box skill-css">CSS</span>
+            <span class="skill-box skill-js">JavaScript</span>
+            <span class="skill-box skill-python">Python</span>
+            <span class="skill-box skill-sql">SQL</span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>My personal portfolio built with HTML, CSS, JS.</p>
+                  <button onclick="window.open('https://arun-portfolionetlifyapp.netlify.app/', '_blank')">
+  View
+</button>
+            </div>
+            <div class="project-card">
+                <h3>Calculator</h3>
+                <p>A simple calculator using JavaScript.</p>
+                <button>View</button>
+            </div>
+       
+       
+    </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: arunkumarafc001@gmail.com</p>
+    </section>
+
+    <!-- Resume Section -->
+<section id="resume">
+  <h2>Resume</h2>
+  <p>Check out my professional experience, skills, and projects in my resume.</p>
+  <a href="Ak_resume.pdf" download>
+    <button class="btn">Download Resume</button>
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Arun | All Rights Reserved</p>
+</footer>
+
+     
+
+
+
+</body>
+</html>
